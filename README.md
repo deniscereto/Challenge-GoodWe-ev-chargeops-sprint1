@@ -3,7 +3,7 @@
 **Equipe:** Cereto Tech1
 **Integrantes (RM):**
 - Denis Urbano Cereto — RM 569187
-- [Nome do(s) demais integrante(s)] — RM [000000]
+
 
 **Desafio:** Enterprise Challenge 2026 — GoodWe / FIAP
 **Sprint:** 01 — Pesquisa e documentação
