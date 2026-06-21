@@ -1,0 +1,84 @@
+<svg viewBox="0 0 1000 900" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1000" height="900" fill="#ffffff"/>
+
+  <text x="500" y="35" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a2e">EV ChargeOps — Arquitetura em 4 Camadas</text>
+
+  <!-- Camada Apresentação -->
+  <rect x="80" y="60" width="840" height="120" rx="10" fill="#e8f0fe" stroke="#3b5bdb" stroke-width="2"/>
+  <text x="500" y="85" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e">CAMADA DE APRESENTAÇÃO</text>
+  <rect x="120" y="100" width="340" height="60" rx="6" fill="#ffffff" stroke="#3b5bdb"/>
+  <text x="290" y="135" text-anchor="middle" font-size="14" fill="#1a1a2e">Dashboard do Gestor (web)</text>
+  <rect x="540" y="100" width="340" height="60" rx="6" fill="#ffffff" stroke="#3b5bdb"/>
+  <text x="710" y="135" text-anchor="middle" font-size="14" fill="#1a1a2e">App/Portal do Morador</text>
+
+  <line x1="500" y1="180" x2="500" y2="210" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="520" y="200" font-size="12" fill="#555">API REST / HTTPS</text>
+
+  <!-- Camada Aplicação -->
+  <rect x="80" y="215" width="840" height="240" rx="10" fill="#fff4e6" stroke="#d9480f" stroke-width="2"/>
+  <text x="500" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e">CAMADA DE APLICAÇÃO</text>
+
+  <rect x="110" y="255" width="220" height="55" rx="6" fill="#ffffff" stroke="#d9480f"/>
+  <text x="220" y="287" text-anchor="middle" font-size="13" fill="#1a1a2e">Session Service</text>
+
+  <rect x="350" y="255" width="220" height="55" rx="6" fill="#ffffff" stroke="#d9480f"/>
+  <text x="460" y="280" text-anchor="middle" font-size="13" fill="#1a1a2e">AI Engine</text>
+  <text x="460" y="297" text-anchor="middle" font-size="11" fill="#555">anomalias · previsão · clustering</text>
+
+  <rect x="590" y="255" width="220" height="55" rx="6" fill="#ffffff" stroke="#d9480f"/>
+  <text x="700" y="280" text-anchor="middle" font-size="13" fill="#1a1a2e">Rateio Engine</text>
+  <text x="700" y="297" text-anchor="middle" font-size="11" fill="#555">kWh × tarifa + exceções</text>
+
+  <rect x="350" y="325" width="220" height="55" rx="6" fill="#ffffff" stroke="#d9480f"/>
+  <text x="460" y="357" text-anchor="middle" font-size="13" fill="#1a1a2e">Billing Service</text>
+
+  <rect x="110" y="395" width="780" height="45" rx="6" fill="#ffe8cc" stroke="#d9480f"/>
+  <text x="500" y="422" text-anchor="middle" font-size="13" fill="#1a1a2e">Banco de Dados (usuário · unidade · sessão · fatura)</text>
+
+  <line x1="500" y1="455" x2="500" y2="485" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="520" y="475" font-size="12" fill="#555">API SEMS (JSON) — polling/webhook</text>
+
+  <!-- Camada Conectividade -->
+  <rect x="80" y="490" width="840" height="140" rx="10" fill="#e6fcf5" stroke="#0ca678" stroke-width="2"/>
+  <text x="500" y="515" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e">CAMADA DE CONECTIVIDADE</text>
+
+  <rect x="110" y="530" width="170" height="80" rx="6" fill="#ffffff" stroke="#0ca678"/>
+  <text x="195" y="560" text-anchor="middle" font-size="13" fill="#1a1a2e">LAN / Wi-Fi</text>
+  <text x="195" y="578" text-anchor="middle" font-size="11" fill="#555">telemetria</text>
+
+  <rect x="300" y="530" width="170" height="80" rx="6" fill="#ffffff" stroke="#0ca678"/>
+  <text x="385" y="560" text-anchor="middle" font-size="13" fill="#1a1a2e">RS-485</text>
+  <text x="385" y="578" text-anchor="middle" font-size="11" fill="#555">medição/inversor PV</text>
+
+  <rect x="490" y="530" width="170" height="80" rx="6" fill="#ffffff" stroke="#0ca678"/>
+  <text x="575" y="560" text-anchor="middle" font-size="13" fill="#1a1a2e">Bluetooth</text>
+  <text x="575" y="578" text-anchor="middle" font-size="11" fill="#555">config local</text>
+
+  <rect x="680" y="530" width="170" height="80" rx="6" fill="#ffffff" stroke="#0ca678"/>
+  <text x="765" y="560" text-anchor="middle" font-size="13" fill="#1a1a2e">Nuvem</text>
+  <text x="765" y="578" text-anchor="middle" font-size="11" fill="#555">GoodWe SEMS</text>
+
+  <line x1="500" y1="630" x2="500" y2="660" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Camada Física -->
+  <rect x="80" y="665" width="840" height="140" rx="10" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+  <text x="500" y="690" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e">CAMADA FÍSICA</text>
+
+  <rect x="160" y="705" width="220" height="75" rx="6" fill="#ffffff" stroke="#7048e8"/>
+  <text x="270" y="737" text-anchor="middle" font-size="13" fill="#1a1a2e">Carregador GoodWe</text>
+  <text x="270" y="755" text-anchor="middle" font-size="13" fill="#1a1a2e">HCA G2</text>
+
+  <rect x="410" y="705" width="180" height="75" rx="6" fill="#ffffff" stroke="#7048e8"/>
+  <text x="500" y="747" text-anchor="middle" font-size="13" fill="#1a1a2e">Cartão RFID</text>
+
+  <rect x="620" y="705" width="180" height="75" rx="6" fill="#ffffff" stroke="#7048e8"/>
+  <text x="710" y="747" text-anchor="middle" font-size="13" fill="#1a1a2e">Veículo Elétrico</text>
+
+  <text x="500" y="840" text-anchor="middle" font-size="13" fill="#888">Fluxo: conexão → autenticação RFID → telemetria (LAN/Wi-Fi/RS-485) → ingestão → IA + Rateio → fatura</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#555"/>
+    </marker>
+  </defs>
+</svg>
